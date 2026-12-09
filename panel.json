@@ -1,0 +1,7 @@
+{
+  "panel": "staff",
+  "folder": "admin-panel",
+  "entry": "src/entry-admin.tsx",
+  "backend": "realtime",
+  "hosting": "vercel"
+}
